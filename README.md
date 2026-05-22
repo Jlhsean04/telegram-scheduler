@@ -127,3 +127,24 @@ telegram-poster/
 ├── .env                    # Configuration file (don't upload!)
 ├── .gitignore             # Git ignore file
 └── README.md              # Documentation
+
+## 🎁 Bonus Features
+
+### 📊 Dashboard
+A web-based dashboard to monitor all posts in real-time.
+
+**Run the dashboard:**
+```bash
+python dashboard.py
+```
+Then open: `http://localhost:5000`
+
+**Dashboard features:**
+- View all posts with status (Posted / Waiting / Failed)
+- Real-time statistics (Total / Posted / Waiting / Failed)
+- Manual "Post Now" button for each Waiting post
+- Refresh button to reload data
+
+### 🖼️ Image Support
+The system supports sending both text and images to Telegram.
+Simply add an image URL in the Image URL column of the sheet.
